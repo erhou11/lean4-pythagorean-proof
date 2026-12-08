@@ -1,5 +1,7 @@
 # Pythagoras in Lean 4, checked by the kernel
 
+[![build](https://github.com/erhou11/lean4-pythagorean-proof/actions/workflows/build.yml/badge.svg)](https://github.com/erhou11/lean4-pythagorean-proof/actions/workflows/build.yml)
+
 A complete, machine-checked proof of the Pythagorean theorem in Lean 4, together with a
 step by step explanation for people who know high school geometry but have never seen a
 proof assistant.
